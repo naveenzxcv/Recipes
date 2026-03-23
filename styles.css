@@ -1,0 +1,106 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap');
+
+
+
+/*universal selector*/ 
+* {
+  
+} 
+
+/*Type selector*/
+body { 
+  
+  background-color:  #e8dbd3;
+  font-family: "Playpen Sans", cursive;
+  background-image: url(img/background.jpg);
+  background-attachment: fixed;
+  
+/*   background-color: rosybrown; */
+}  
+
+/*Class selector*/
+.meat {
+  color: #75474a;
+  font-weight: 800;
+}
+
+
+/*ID selector*/
+#ingredients {
+}
+
+/*Descendant selector*/
+#intro img {
+  border: #75474a 5px solid;
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+/*Grouping selector*/
+header, footer, main, div {
+  
+  
+}
+
+
+/*Exercise: Give all Anchor tags the text color of Brown*/
+a {
+ color: #aa7d7a;
+}
+
+
+/* according to mockup */
+header, main, footer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+main {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+nav {
+  margin-bottom:: 20px;
+}
+
+footer {
+  margin-top: 10px;
+}
+
+#ingredients {
+  background-color: #f3eeea;
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+
+header, nav, footer {
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+  font-size: 36px;
+}
+
+p, li {
+  line-height: 2;
+}
+
+#back-to-top {
+  display: block;
+  text-align: right;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #75474a;
+  margin: 10px auto;
+  padding: 20px;
+  border-radius: 5px;
+  color: white;
+  font-weight: 800;
+}
